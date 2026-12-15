@@ -24,8 +24,8 @@ public class Targets {
 
 
     @Column(name = "iso_country", length = 2, nullable = false)
-@JdbcTypeCode(SqlTypes.CHAR)
-private String countryIso;
+    @JdbcTypeCode(SqlTypes.CHAR)
+    private String countryIso;
 
     @Column(name = "target_year")   // garde ici le nom réel de la colonne en base
     private Integer targetYear;
